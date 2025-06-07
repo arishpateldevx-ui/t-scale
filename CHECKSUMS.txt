@@ -1,0 +1,2 @@
+cc4c8e4d49ac5b94a272d99936331e9da5b1173629fd9cf633aa548ab1ade13c  TScale-Client-Setup.exe
+44a0d7c0c752c274c951805680d60d094ea5643d35b6f2ac6bb24b3ee965127d  TScale-Android.apk

@@ -1,0 +1,10 @@
+*.exe
+*.apk
+*.msi
+*.zip
+*.tar.gz
+*.key
+*.crt
+*.pem
+.DS_Store
+Thumbs.db
