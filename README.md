@@ -4,10 +4,10 @@
   <p><strong>Zero-Trust End-to-End Encrypted Private Network Client</strong></p>
 
   <p>
-    <a href="../../releases/latest">
+    <a href="#download">
       <img src="https://img.shields.io/badge/version-v2.0.22-0ea5e9?style=for-the-badge" alt="Version" />
     </a>
-    <a href="../../releases/latest">
+    <a href="#download">
       <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Android-1e293b?style=for-the-badge" alt="Platform" />
     </a>
     <a href="#pricing--premium-access">
@@ -36,12 +36,12 @@ The T-Scale Client application is publicly available for download. **Active VPN 
 
 ## Download
 
-Download the latest signed release installers from the [**Releases**](../../releases/latest) section:
+Download the latest signed installers directly below (or from the [`downloads/`](downloads) folder):
 
-| Platform | Package | Requirements | Download |
+| Platform | Package | Requirements | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **Windows (64-bit)** | `TScale-Client-Setup.exe` | Windows 10 / 11 (x64) | [Latest Release](../../releases/latest) |
-| **Android** | `TScale-Android.apk` | Android 7.0+ (API 24+) | [Latest Release](../../releases/latest) |
+| **Windows (64-bit)** | `TScale-Client-Setup.exe` | Windows 10 / 11 (x64) | [Download Windows Setup](https://github.com/arishpateldevx-ui/t-scale/raw/main/downloads/TScale-Client-Setup.exe) |
+| **Android** | `TScale-Android.apk` | Android 7.0+ (API 24+) | [Download Android APK](https://github.com/arishpateldevx-ui/t-scale/raw/main/downloads/TScale-Android.apk) |
 
 > **Note:** An active T-Scale Premium subscription is required to sign in and establish an encrypted connection. See [Pricing & Premium Access](#pricing--premium-access) below.
 
@@ -86,7 +86,7 @@ While the T-Scale Client is publicly downloadable, **private infrastructure setu
 
 ### Request Setup & Premium Access
 
-To activate a Premium plan, schedule setup, or request custom enterprise pricing, open an inquiry via this repository's [**Issues**](../../issues) or [**Discussions**](../../discussions) tab.
+To activate a Premium plan, schedule setup, or request custom enterprise pricing, open an inquiry via this repository's [**Issues**](https://github.com/arishpateldevx-ui/t-scale/issues) or [**Discussions**](https://github.com/arishpateldevx-ui/t-scale/discussions) tab.
 
 ---
 
